@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Ring-Camera&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Ring-Camera banner" />
+# MuseAi-Ring-Camera
+> MuseAi-Ring — a plain-English field guide to what Muse can check through Ring doorbell cameras, and their limits.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 # MuseAi-Ring
 
 <img width="896" height="504" alt="MuseAi-Ring commercial - large GIF" src="https://github.com/user-attachments/assets/25c9864f-7ad8-4870-9e3c-ffd113f5b419" />
